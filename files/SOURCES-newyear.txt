@@ -1,0 +1,5 @@
+Новогодний будильник Hey Time (сезон 1 декабря - 15 января)
+snd_alarm_ny_piano.ogg: SunixMuz, https://freesound.org/s/770598/, CC BY 4.0
+snd_alarm_ny_feya.ogg: Kevin MacLeod (incompetech.com), "Dance of the Sugar Plum Fairy", CC BY 4.0
+snd_alarm_ny_wish.ogg: Kevin MacLeod (incompetech.com), "Wish Background", CC BY 4.0
+Мелодии обрезаны, склеены в круг, громкость выровнена. https://creativecommons.org/licenses/by/4.0/
